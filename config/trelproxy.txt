@@ -1,0 +1,5 @@
+tg://proxy?server=87.248.144.158&port=8880&secret=dd79e344818749bd7ac519130220c25d09
+
+tg://proxy?server=85.133.200.45&port=8880&secret=dd1603010200010001fc030386e24c3add
+
+tg://proxy?server=haf.torob.ir.solzairanbad.ir&port=8880&secret=79e344818749bd7ac519130220c25d09
