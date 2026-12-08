@@ -3,3 +3,14 @@ tg://proxy?server=87.248.144.158&port=8880&secret=dd79e344818749bd7ac519130220c2
 tg://proxy?server=85.133.200.45&port=8880&secret=dd1603010200010001fc030386e24c3add
 
 tg://proxy?server=haf.torob.ir.solzairanbad.ir&port=8880&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=91.234.147.10&port=2020&secret=00000000000000000000000000000000
+
+https://t.me/proxy?server=irancell-mci.ir.gybshdjls.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d
+
+https://t.me/proxy?server=sejil.ir.pqrtgdscin.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d
+
+https://t.me/proxy?server=sefid.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09
+
+https://t.me/proxy?server=91.107.140.144&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0
+
+https://t.me/proxy?server=ferecans.jadidmadid.info&port=7799&secret=dd10400103324995b07c030386e886e7f1
